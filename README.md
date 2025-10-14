@@ -58,6 +58,11 @@ Closing the terminal → kills the whole session, so the venv is gone automatica
 
 ```
 
+Run 
+```
+python3 simple_chatbot.py
+```
+
 - [1] https://www.cohorte.co/blog/using-ollama-with-python-step-by-step-guide
 - [2] https://stackoverflow.com/questions/48941116/does-python-pip-have-the-equivalent-of-nodes-package-json
 - [3] https://www.gpu-mart.com/blog/ollama-api-usage-examples

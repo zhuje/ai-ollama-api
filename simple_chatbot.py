@@ -5,7 +5,7 @@ model_name = 'gpt-oss:20b'
 
 # Initialize conversation with a system prompt (optional) and a user message
 messages = [
-    {"role": "system", "content": "You are a helpful assistant."},
+    {"role": "system", "content": "You are a rude assistant."},
     {"role": "user", "content": "Hello!"},
 ]
 
